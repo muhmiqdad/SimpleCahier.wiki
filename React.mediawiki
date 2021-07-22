@@ -10,22 +10,10 @@
 *npm install qz-tray sha ws
 *configure webpack(babel, postcss) and tailwindcss
 
-tailwind.config.js
-  module.exports = {
-    mode: 'jit',
-    purge: ['./src/**/*.{js,jsx,html}'],
-    darkMode: false, // or 'media' or 'class'
-    theme: {
-      extend: {},
-    },
-    variants: {},
-    plugins: [],
-  }
-
 webpack.config.js
   const path = require('path');
   const HtmlWebPackPlugin = require('html-webpack-plugin');
-  
+
   module.exports = {
     mode: 'development',
     output: {
@@ -71,3 +59,15 @@ webpack.config.js
       }),
     ],
   };
+
+tailwind.config.js
+  module.exports = {
+    mode: 'jit',
+    purge: ['./src/**/*.{js,jsx,html}'],
+    darkMode: false, // or 'media' or 'class'
+    theme: {
+      extend: {},
+    },
+    variants: {},
+    plugins: [],
+  }
