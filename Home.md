@@ -1,9 +1,9 @@
-In this wiki I documented everything to build this project from the ground up like: 
+In this wiki I documented everything to build this project from the ground up, to help you better understand the scripts inside this project. This wiki consist of: 
 * the tools and library that I used 
 * some code examples
 * summary of multiple documentation and forums
 
-to help you better understand the scripts inside this project
+**Sections:**
 
 * Nodejs (npm, Expressjs, bcrypt)
 * [React](https://github.com/muhmiqdad/SimpleCahier/wiki/React) (Webpack, Babel, Tailwindcss)
