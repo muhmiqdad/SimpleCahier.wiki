@@ -2,6 +2,6 @@ In this wiki I documented everything to build this project from the ground up li
 
 * Nodejs (npm, Expressjs, bcrypt)
 * [React](https://github.com/muhmiqdad/SimpleCahier/wiki/React) (Webpack, Babel, Tailwindcss)
-* Mariadb
-* Bash
+* [Mariadb](https://github.com/muhmiqdad/SimpleCahier/wiki/Mariadb)
+* [Bash](https://github.com/muhmiqdad/SimpleCahier/wiki/Bash)
 * Printing (ESCPOS Command, QZ-Tray, Rawbt, encoding(hex, base64))
