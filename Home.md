@@ -1,7 +1,7 @@
-In this wiki I documented everything to build this project from the ground up, to help you better understand the scripts and structure inside this project. This wiki consist of: 
-* Tools and library that I used 
-* Some code examples
-* Summary of multiple documentation and forums that I've read
+In this wiki I documented everything to build this project from the ground up. This wiki consist of: 
+* Tools and library used 
+* Some code examples (to help you better understand the scripts)
+* Summary of multiple documentation and forums 
 
 ### Sections
 
