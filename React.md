@@ -80,6 +80,9 @@ Install React without CRA so I have to add dependencies manually but I can modif
     }
 
 
+
+
+
     mkdir react
     cd react
     npm init
