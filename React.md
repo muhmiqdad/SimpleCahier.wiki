@@ -17,6 +17,7 @@ Then run this command
 
 * configure webpack(babel, postcss) and tailwindcss
 
+### Config file
 **webpack.config.js**
 
     const path = require('path');
