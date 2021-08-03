@@ -5,7 +5,7 @@ Install React without CRA so I have to add dependencies manually but I can modif
 * configure webpack(babel, postcss) and tailwindcss
 * npm install qz-tray sha ws jsrsasign
 
-Then run this command
+* Then run this command
 
     mkdir react
     cd react
