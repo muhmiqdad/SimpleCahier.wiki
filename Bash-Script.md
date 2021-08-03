@@ -7,8 +7,9 @@ SSH from another server
     EOF
 
 Download and call api
-  curl -H "Content-Type: application/json" -d '{"nama":"anjay"}' http://3.1.136.192:3000
-  curl -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/odoo.conf" -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/keypair.pem" -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/extra_addons.zip"
+
+    curl -H "Content-Type: application/json" -d '{"nama":"anjay"}' http://3.1.136.192:3000
+    curl -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/odoo.conf" -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/keypair.pem" -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/extra_addons.zip"
 
 * sudo du -h -d 1
 * sudo chmod 777 health_check.sh
