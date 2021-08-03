@@ -20,7 +20,7 @@ Download and call api
 *(crontab -l && echo "* * * * * /home/ubuntu/health_check.sh > /home/ubuntu/health_check.log 2>&1") | crontab -
 
 
-***
+__________
 
 
 AWS Cloudwatch Agent (This will be replaced by prometheus)
