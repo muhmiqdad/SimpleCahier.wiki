@@ -38,6 +38,7 @@ AWS Cloudwatch Agent (This will be replaced by prometheus)
     agent/etc/amazon-cloudwatch-agent.json
 
 AWS EFS
+
     sudo apt-get update
     sudo apt-get -y install git binutils
     git clone https://github.com/aws/efs-utils
@@ -53,11 +54,13 @@ AWS EFS
     sudo bash -c "echo 15000 > /sys/class/bdi/0:$(stat -c '%d' efs)/read_ahead_kb"
 
 AWS EBS
+
     sudo resize2fs /dev/nvme0n1p1
     sudo growpart /dev/nvme0n1 1
     lsblk
     df -hT
 
 QZ-Tray
+
     chmod +x qz-tray-community-2.1.3.run
     sudo ./qz-tray-community-2.1.3.run* 
