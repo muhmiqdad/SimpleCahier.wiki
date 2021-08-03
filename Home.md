@@ -5,4 +5,4 @@
         sudo sed -i "/127.0.0.1:8069/a\\ server ${ip// /}:8069 weight=10;" /etc/nginx/sites-enabled/default
         sudo sed -i "/ip=(/a\\${ip// /}" /home/ubuntu/health_check.sh
         sudo service nginx reload
-        EOF
+     EOF
