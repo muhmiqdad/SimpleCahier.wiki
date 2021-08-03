@@ -1,3 +1,4 @@
+Install React without CRA so I have to add dependencies manually but I can modify anything
 * Install node V14
 * make node 14 as default
 * mkdir react
@@ -6,8 +7,6 @@
 * npm install react react-dom
 * npm install --save-dev @babel/core @babel/preset-react
 * npm install --save-dev webpack webpack-cli webpack-dev-server babel-loader css-loader style-loader html-webpack-plugin postcss-loader
-* npm install --save-dev tailwindcss postcss autoprefixer
-* npm install qz-tray sha ws jsrsasign
 * configure webpack(babel, postcss) and tailwindcss
 
 **webpack.config.js**
@@ -73,3 +72,6 @@
       variants: {},
       plugins: [],
     }
+
+* npm install --save-dev tailwindcss postcss autoprefixer
+* npm install qz-tray sha ws jsrsasign
