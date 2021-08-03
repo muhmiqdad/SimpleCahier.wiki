@@ -2,7 +2,7 @@
 Install React without CRA so I have to add dependencies manually but I can modify anything
 * Install node V14
 * Make node 14 as default
-* Then run this command
+Then run this command
 
     mkdir react
     cd react
@@ -78,16 +78,4 @@ Install React without CRA so I have to add dependencies manually but I can modif
       variants: {},
       plugins: [],
     }
-
-
-
-
-
-    mkdir react
-    cd react
-    npm init
-    npm install react react-dom
-    npm install --save-dev @babel/core @babel/preset-react
-    npm install --save-dev webpack webpack-cli webpack-dev-server babel-loader css-loader style-loader html-webpack-plugin postcss-loader
-    npm install --save-dev tailwindcss postcss autoprefixer
 
