@@ -60,10 +60,3 @@ AWS EBS
     sudo growpart /dev/nvme0n1 1
     lsblk
     df -hT
-
-***
-
-QZ-Tray
-
-    chmod +x qz-tray-community-2.1.3.run
-    sudo ./qz-tray-community-2.1.3.run* 
