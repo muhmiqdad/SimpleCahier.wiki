@@ -2,6 +2,10 @@
 Install React without CRA so I have to add dependencies manually but I can modify anything
 * Install node V14
 * Make node 14 as default
+* configure webpack(babel, postcss) and tailwindcss
+* npm install qz-tray sha ws jsrsasign
+
+
 Then run this command
 
     mkdir react
@@ -12,8 +16,6 @@ Then run this command
     npm install --save-dev webpack webpack-cli webpack-dev-server babel-loader css-loader style-loader html-webpack-plugin postcss-loader
     npm install --save-dev tailwindcss postcss autoprefixer
 
-* configure webpack(babel, postcss) and tailwindcss
-* npm install qz-tray sha ws jsrsasign
 
 **webpack.config.js**
 
