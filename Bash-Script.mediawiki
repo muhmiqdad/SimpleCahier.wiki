@@ -17,8 +17,7 @@ Download and call api
 *tail -f /var/log/odoo/odoo-server.log
 *yes yes | find sessions -mtime +2 -exec sudo rm {} \;
 *sudo fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=64 --size=2G --readwrite=randread
-
-(crontab -l && echo "* * * * * /home/ubuntu/health_check.sh > /home/ubuntu/health_check.log 2>&1") | crontab -
+*(crontab -l && echo "* * * * * /home/ubuntu/health_check.sh > /home/ubuntu/health_check.log 2>&1") | crontab -
 
 AWS Cloudwatch Agent (This will be replaced by prometheus)
   wget https://s3.amazonaws.com/amazoncloudwatch-agent/debian/amd64/latest/amazon-cloudwatch-agent.deb
