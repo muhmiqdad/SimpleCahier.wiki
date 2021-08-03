@@ -10,7 +10,7 @@
 * npm install qz-tray sha ws jsrsasign
 * configure webpack(babel, postcss) and tailwindcss
 
-webpack.config.js
+**webpack.config.js**
 
     const path = require('path');
     const HtmlWebPackPlugin = require('html-webpack-plugin');
@@ -61,14 +61,15 @@ webpack.config.js
       ],
     };
 
-tailwind.config.js
-  module.exports = {
-    mode: 'jit',
-    purge: ['./src/**/*.{js,jsx,html}'],
-    darkMode: false, // or 'media' or 'class'
-    theme: {
-      extend: {},
-    },
-    variants: {},
-    plugins: [],
-  }
+**tailwind.config.js**
+
+    module.exports = {
+      mode: 'jit',
+      purge: ['./src/**/*.{js,jsx,html}'],
+      darkMode: false, // or 'media' or 'class'
+      theme: {
+        extend: {},
+      },
+      variants: {},
+      plugins: [],
+    }
