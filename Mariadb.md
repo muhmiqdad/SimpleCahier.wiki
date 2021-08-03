@@ -1,7 +1,7 @@
 **NETWORKING**
 - max_allowed_packet default on mariadb > v10
 
-**#CACHING**
+**CACHING**
 - innodb_buffer_pool_size 
 - innodb_buffer_pool_chunk_size
 - innodb_buffer_pool_instances        = 1
@@ -12,25 +12,25 @@
 - innodb_flush_sync                   = off
 - innodb_buffer_pool_dump_at_shutdown = off
 
-#THREADING
+**THREADING**
 - thread_handling set to conncetion
 - innodb_read_io_threads
 
-#QUERYING
+**QUERYING**
 - Group multiple query together 
 - log_output = 'TABLE';
 - slow_query_log                      = on
 - long_query_time
 
-#INDEXING
+**INDEXING**
 - Match Against
 - Like
 
-#TABLESPACE
+**TABLESPACE**
 - Defragment
 - Stict mode
 
-#USEFUL SQL COMMAND
+**USEFUL SQL COMMAND**
 mysql -u root -prodarorada
 sudo service mariadb restart
 
