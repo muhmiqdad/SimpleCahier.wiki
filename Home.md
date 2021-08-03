@@ -3,7 +3,7 @@ In this wiki I documented everything to build this project from the ground up, t
 * some code examples
 * summary of multiple documentation and forums
 
-**Sections:**
+### Sections
 
 * Nodejs (npm, Expressjs, bcrypt)
 * [React](https://github.com/muhmiqdad/SimpleCahier/wiki/React) (Webpack, Babel, Tailwindcss)
