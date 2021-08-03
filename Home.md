@@ -1,6 +1,7 @@
-In this documentation I mention all the details to build this repo from the ground up
+In this wiki I documented everything to build this project from the ground up like the tools and library that I used and some code examples to help you better understand scripts inside this project.
 
-* Nodejs (npm, Expressjs)
+* Nodejs (npm, Expressjs, bcrypt)
 * React (Webpack, Babel, Tailwindcss)
 * Mariadb
 * Bash
+* Printing (ESCPOS Command, QZ-Tray, Rawbt, encoding(hex, base64))
