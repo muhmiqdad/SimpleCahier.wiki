@@ -24,10 +24,8 @@ Another useful script
     (crontab -l && echo "* * * * * /home/ubuntu/health_check.sh > /home/ubuntu/health_check.log 2>&1") | crontab -
 
 
-
+# For AWS
 ***
-
-
 
 AWS Cloudwatch Agent (This will be replaced by prometheus)
 
