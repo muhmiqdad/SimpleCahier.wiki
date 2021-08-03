@@ -26,6 +26,7 @@ Download and call api
 
 
 AWS Cloudwatch Agent (This will be replaced by prometheus)
+
     wget https://s3.amazonaws.com/amazoncloudwatch-agent/debian/amd64/latest/amazon-cloudwatch-agent.deb
     sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
     curl -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/amazon-cloudwatch-agent.json"
