@@ -3,6 +3,7 @@ Install React without CRA so I have to add dependencies manually but I can modif
 * Install node V14
 * Make node 14 as default
 * Then run this command
+
     mkdir react
     cd react
     npm init
