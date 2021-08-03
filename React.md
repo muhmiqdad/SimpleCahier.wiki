@@ -13,6 +13,7 @@ Install React without CRA so I have to add dependencies manually but I can modif
     npm install --save-dev tailwindcss postcss autoprefixer
 
 * configure webpack(babel, postcss) and tailwindcss
+* npm install qz-tray sha ws jsrsasign
 
 **webpack.config.js**
 
@@ -77,4 +78,13 @@ Install React without CRA so I have to add dependencies manually but I can modif
       variants: {},
       plugins: [],
     }
+
+
+    mkdir react
+    cd react
+    npm init
+    npm install react react-dom
+    npm install --save-dev @babel/core @babel/preset-react
+    npm install --save-dev webpack webpack-cli webpack-dev-server babel-loader css-loader style-loader html-webpack-plugin postcss-loader
+    npm install --save-dev tailwindcss postcss autoprefixer
 
