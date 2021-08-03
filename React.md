@@ -14,11 +14,9 @@ Command
     npm install --save-dev webpack webpack-cli webpack-dev-server babel-loader css-loader style-loader html-webpack-plugin postcss-loader
     npm install --save-dev tailwindcss postcss autoprefixer
     npm install qz-tray sha ws jsrsasign
+    mkdir src
 
 * configure webpack(babel, postcss) and tailwindcss
-
-
-
 
 ## Config file
 **webpack.config.js**
