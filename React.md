@@ -75,7 +75,7 @@ Command
     module.exports = {
       mode: 'jit',
       purge: ['./src/**/*.{js,jsx,html}'],
-      darkMode: false, // or 'media' or 'class'
+      darkMode: false,
       theme: {
         extend: {},
       },
