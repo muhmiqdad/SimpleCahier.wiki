@@ -4,7 +4,7 @@ Install React without CRA so I have to add dependencies manually but I can modif
 * Make node 14 as default
 * Run this command
 
-Then run this command
+
 
     mkdir react
     cd react
@@ -17,7 +17,7 @@ Then run this command
 
 * configure webpack(babel, postcss) and tailwindcss
 
-### Config file
+## Config file
 **webpack.config.js**
 
     const path = require('path');
