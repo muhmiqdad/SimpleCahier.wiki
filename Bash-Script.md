@@ -25,7 +25,6 @@ Another useful script
 
 
 # For AWS
-***
 
 AWS Cloudwatch Agent (This will be replaced by prometheus)
 
@@ -61,6 +60,8 @@ AWS EBS
     sudo growpart /dev/nvme0n1 1
     lsblk
     df -hT
+
+***
 
 QZ-Tray
 
