@@ -9,15 +9,15 @@ Download and call api
   curl -H "Content-Type: application/json" -d '{"nama":"anjay"}' http://3.1.136.192:3000
   curl -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/odoo.conf" -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/keypair.pem" -O "https://data-publik.s3.ap-southeast-1.amazonaws.com/setup+odoo+sakinah/extra_addons.zip"
 
-*sudo du -h -d 1
-*sudo chmod 777 health_check.sh
-*sudo chown -R odoo /mnt/odoo/odoo_data
+* sudo du -h -d 1
+* sudo chmod 777 health_check.sh
+* sudo chown -R odoo /mnt/odoo/odoo_data
 
-*sudo sed -i "/ip=(/a\\${ip// /}" /home/ubuntu/health_check.sh
-*tail -f /var/log/odoo/odoo-server.log
-*yes yes | find sessions -mtime +2 -exec sudo rm {} \;
-*sudo fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=64 --size=2G --readwrite=randread
-*(crontab -l && echo "* * * * * /home/ubuntu/health_check.sh > /home/ubuntu/health_check.log 2>&1") | crontab -
+* sudo sed -i "/ip=(/a\\${ip// /}" /home/ubuntu/health_check.sh
+* tail -f /var/log/odoo/odoo-server.log
+* yes yes | find sessions -mtime +2 -exec sudo rm {} \;
+* sudo fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=64 --size=2G --readwrite=randread
+* (crontab -l && echo "* * * * * /home/ubuntu/health_check.sh > /home/ubuntu/health_check.log 2>&1") | crontab -
 
 
 
