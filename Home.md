@@ -1,5 +1,5 @@
 In this wiki I documented everything to build this project from the ground up. This wiki consist of: 
-* Tools and library used 
+* Tools and library used in this repo
 * Some code examples (to help you better understand the scripts)
 * Summary of multiple documentation and forums 
 
